@@ -1,0 +1,6 @@
+services:
+  loanpilot:
+    build: .
+    ports: ["8000:8000"]
+    env_file: [.env]
+    volumes: ["./traces:/app/traces"]

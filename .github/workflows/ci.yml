@@ -1,0 +1,36 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - run: pip install -e ".[dev]"
+      - run: ruff check src tests eval
+      - run: pytest -q
+      - name: Offline eval gate (rules-only baseline must never miss a DECLINE)
+        run: python eval/run_eval.py --provider mock --n 200 --min-accuracy 85 --out /tmp/eval
+      - run: python eval/retrieval_eval.py
+
+  docker:
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t loanpilot .
+      - run: |
+          docker run -d -p 8000:8000 --name lp loanpilot
+          for i in $(seq 1 20); do curl -fs localhost:8000/health && break; sleep 1; done
+          curl -fs -X POST localhost:8000/v1/underwrite -H 'content-type: application/json' \
+            -d "{\"document\": $(python3 -c 'import json;print(json.dumps(open("data/samples/clean_salaried.txt").read()))')}" | head -c 400

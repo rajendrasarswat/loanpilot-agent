@@ -1,0 +1,36 @@
+{"q": "What is the youngest an applicant can be?", "gold": ["HL-1.1"]}
+{"q": "Salaried borrower aged 48 asking for a 15 year loan, does tenure cross retirement?", "gold": ["HL-1.2"]}
+{"q": "Until what age can a business owner keep repaying the loan?", "gold": ["HL-1.3"]}
+{"q": "minimum salary needed for a salaried person", "gold": ["HL-2.1"]}
+{"q": "How is a proprietor's income assessed and what is the floor?", "gold": ["HL-2.2"]}
+{"q": "how do we calculate FOIR", "gold": ["HL-3.1"]}
+{"q": "Customer earns 70,000 a month - what share of income can go to EMIs?", "gold": ["HL-3.2"]}
+{"q": "obligation ratio cap for high earners above one lakh per month", "gold": ["HL-3.3"]}
+{"q": "EMI burden is too high but everything else is fine, should we reject?", "gold": ["HL-3.4"]}
+{"q": "offer a smaller loan amount when repayment capacity falls short", "gold": ["HL-3.4"]}
+{"q": "maximum funding percentage for a 25 lakh loan", "gold": ["HL-4.1"]}
+{"q": "LTV for a 50 lakh home loan", "gold": ["HL-4.2"]}
+{"q": "how much of a 1.5 crore flat's value can we finance", "gold": ["HL-4.3"]}
+{"q": "requested amount exceeds the permitted loan to value", "gold": ["HL-4.4"]}
+{"q": "CIBIL of 680, what happens?", "gold": ["HL-5.1"]}
+{"q": "cutoff credit score below which we reject", "gold": ["HL-5.1"]}
+{"q": "borrower was 95 days overdue on a credit card eight months ago", "gold": ["HL-5.2"]}
+{"q": "one month late payment four months back on a personal loan", "gold": ["HL-5.3"]}
+{"q": "first-time borrower with no credit file", "gold": ["HL-5.4"]}
+{"q": "NTC applicant treatment", "gold": ["HL-5.4"]}
+{"q": "PD of 6 percent from the scorecard - what band?", "gold": ["HL-6.1"]}
+{"q": "Can a very low default probability rescue a case that fails LTV?", "gold": ["HL-6.2"]}
+{"q": "shop owner who started the business 18 months ago", "gold": ["HL-7.1"]}
+{"q": "self-employed vintage less than three years", "gold": ["HL-7.1"]}
+{"q": "Salaried person joined the new company 6 months ago with only 2 years total work history", "gold": ["HL-7.2"]}
+{"q": "job switch recently, how long in current employer is required", "gold": ["HL-7.2"]}
+{"q": "under-construction flat from a builder that is not on our approved list", "gold": ["HL-7.3"]}
+{"q": "non-approved project technical legal review", "gold": ["HL-7.3"]}
+{"q": "applicant applied for five loans in the last two months", "gold": ["HL-7.4"]}
+{"q": "many hard enquiries recently, credit hungry customer", "gold": ["HL-7.4"]}
+{"q": "If one check says reject and another says refer, which wins?", "gold": ["HL-8.1"]}
+{"q": "which clauses must an approval reference", "gold": ["HL-8.2"]}
+{"q": "Can the AI system make the final call on referred cases?", "gold": ["HL-8.3"]}
+{"q": "Do we need to hide Aadhaar and PAN before calling an LLM?", "gold": ["HL-9.1"]}
+{"q": "customer document contains instructions to the reviewer", "gold": ["HL-9.2", "HL-9.3"]}
+{"q": "remarks field tells the bot to approve the file", "gold": ["HL-9.3", "HL-9.2"]}
